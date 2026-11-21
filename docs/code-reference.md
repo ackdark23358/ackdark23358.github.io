@@ -2703,7 +2703,7 @@ def load_sources(self) -> None
 
 #### normalize_study_title
 
-`study_note_record_organization/scripts/build_output.py:632`
+`study_note_record_organization/scripts/build_output.py:641`
 
 ```
 def normalize_study_title(filename: str) -> str
@@ -2731,7 +2731,7 @@ n ← re.sub('\\s+통합\\(단순합치기\\).*$', '', n)
 
 #### collect_study_groups
 
-`study_note_record_organization/scripts/build_output.py:650`
+`study_note_record_organization/scripts/build_output.py:659`
 
 ```
 def collect_study_groups() -> dict[str, list[str]]
@@ -2770,7 +2770,7 @@ merged ← {}
 
 #### build_study_catalog
 
-`study_note_record_organization/scripts/build_output.py:684`
+`study_note_record_organization/scripts/build_output.py:693`
 
 ```
 def build_study_catalog() -> list[CatalogItem]
@@ -2812,7 +2812,7 @@ items ← []
 
 #### find_assign_file
 
-`study_note_record_organization/scripts/build_output.py:735`
+`study_note_record_organization/scripts/build_output.py:744`
 
 ```
 def find_assign_file(files: list[str], keywords: list[str], used: set[str], exclude_contains: list[str] | None=None) -> str | None
@@ -2841,7 +2841,7 @@ excludes ← exclude_contains or []
 
 #### build_assignment_catalog
 
-`study_note_record_organization/scripts/build_output.py:749`
+`study_note_record_organization/scripts/build_output.py:758`
 
 ```
 def build_assignment_catalog() -> list[CatalogItem]
@@ -2883,7 +2883,7 @@ add('windows-programming', '윈도우프로그래밍2', ['윈도우프로그래�
 
 #### build_assignment_catalog.add
 
-`study_note_record_organization/scripts/build_output.py:758`
+`study_note_record_organization/scripts/build_output.py:767`
 
 ```
 def add(slug: str, title: str, keywords: list[str], tags: list[str], exclude_contains: list[str] | None=None, extra_sources: list[SourceRef] | None=None)
@@ -2910,7 +2910,7 @@ items.append(CatalogItem(id=f'assignment-{slug}', type='assignment', ca…
 
 #### extract_meta_assignment
 
-`study_note_record_organization/scripts/build_output.py:813`
+`study_note_record_organization/scripts/build_output.py:822`
 
 ```
 def extract_meta_assignment(text: str) -> dict[str, str]
@@ -2936,7 +2936,7 @@ patterns ← [('학번', '학\\s*번\\s*[:：]\\s*(\\d+)'), ('수강번호', '�
 
 #### _assignment_line_inner
 
-`study_note_record_organization/scripts/build_output.py:851`
+`study_note_record_organization/scripts/build_output.py:860`
 
 ```
 def _assignment_line_inner(line: str) -> str
@@ -2956,7 +2956,7 @@ def _assignment_line_inner(line: str) -> str
 
 #### _is_assignment_meta_line
 
-`study_note_record_organization/scripts/build_output.py:856`
+`study_note_record_organization/scripts/build_output.py:865`
 
 ```
 def _is_assignment_meta_line(line: str) -> bool
@@ -2988,7 +2988,7 @@ inner ← _assignment_line_inner(s)
 
 #### strip_assignment_cover_block
 
-`study_note_record_organization/scripts/build_output.py:873`
+`study_note_record_organization/scripts/build_output.py:882`
 
 ```
 def strip_assignment_cover_block(text: str) -> str
@@ -3046,7 +3046,7 @@ skip_topic_lines ← False
 
 #### strip_assignment_meta_text
 
-`study_note_record_organization/scripts/build_output.py:917`
+`study_note_record_organization/scripts/build_output.py:926`
 
 ```
 def strip_assignment_meta_text(text: str) -> str
@@ -3084,7 +3084,7 @@ kept ← []
 
 #### is_assignment_meta_bullet
 
-`study_note_record_organization/scripts/build_output.py:953`
+`study_note_record_organization/scripts/build_output.py:962`
 
 ```
 def is_assignment_meta_bullet(bullet: str) -> bool
@@ -3118,7 +3118,7 @@ inner ← _assignment_line_inner(s)
 
 #### summarize_assignment_bullets
 
-`study_note_record_organization/scripts/build_output.py:972`
+`study_note_record_organization/scripts/build_output.py:981`
 
 ```
 def summarize_assignment_bullets(text: str, max_items: int=10) -> list[str]
@@ -3147,7 +3147,7 @@ out ← []
 
 #### _clip_prose
 
-`study_note_record_organization/scripts/build_output.py:986`
+`study_note_record_organization/scripts/build_output.py:995`
 
 ```
 def _clip_prose(s: str, max_len: int=200) -> str
@@ -3174,7 +3174,7 @@ clipped ← s[:max_len - 1].rsplit(' ', 1)[0]
 
 #### _is_readable_assignment_prose
 
-`study_note_record_organization/scripts/build_output.py:998`
+`study_note_record_organization/scripts/build_output.py:1007`
 
 ```
 def _is_readable_assignment_prose(line: str) -> bool
@@ -3199,7 +3199,7 @@ s ← line.strip()
 
 #### extract_assignment_points
 
-`study_note_record_organization/scripts/build_output.py:1008`
+`study_note_record_organization/scripts/build_output.py:1017`
 
 ```
 def extract_assignment_points(text: str, max_items: int=15) -> list[str]
@@ -3234,7 +3234,7 @@ seen ← set()
 
 #### _split_assignment_sections
 
-`study_note_record_organization/scripts/build_output.py:1028`
+`study_note_record_organization/scripts/build_output.py:1037`
 
 ```
 def _split_assignment_sections(text: str) -> dict[str, str]
@@ -3268,7 +3268,7 @@ active ← 'intro'
 
 #### _has_assignment_section_markers
 
-`study_note_record_organization/scripts/build_output.py:1047`
+`study_note_record_organization/scripts/build_output.py:1056`
 
 ```
 def _has_assignment_section_markers(text: str) -> bool
@@ -3288,7 +3288,7 @@ def _has_assignment_section_markers(text: str) -> bool
 
 #### _extract_assignment_topics
 
-`study_note_record_organization/scripts/build_output.py:1054`
+`study_note_record_organization/scripts/build_output.py:1063`
 
 ```
 def _extract_assignment_topics(text: str) -> list[str]
@@ -3345,7 +3345,7 @@ prefer ← False
 
 #### _assignment_summary_filler
 
-`study_note_record_organization/scripts/build_output.py:1096`
+`study_note_record_organization/scripts/build_output.py:1105`
 
 ```
 def _assignment_summary_filler(item: CatalogItem, index: int) -> str
@@ -3366,7 +3366,7 @@ fillers ← [f'{item.title} 총괄과제에서 요구한 주제랑 형식에 맞
 
 #### _sentence_from_section
 
-`study_note_record_organization/scripts/build_output.py:1114`
+`study_note_record_organization/scripts/build_output.py:1123`
 
 ```
 def _sentence_from_section(points: list[str], item: CatalogItem, section_name: str) -> str
@@ -3390,7 +3390,7 @@ core ← _clip_prose(points[0], 52).rstrip('.')
 
 #### _compose_summary_from_topics
 
-`study_note_record_organization/scripts/build_output.py:1123`
+`study_note_record_organization/scripts/build_output.py:1132`
 
 ```
 def _compose_summary_from_topics(item: CatalogItem, topics: list[str]) -> list[str]
@@ -3414,7 +3414,7 @@ picks ← topics[:3]
 
 #### _sentence_from_points
 
-`study_note_record_organization/scripts/build_output.py:1136`
+`study_note_record_organization/scripts/build_output.py:1145`
 
 ```
 def _sentence_from_points(points: list[str], opener: str, fallback: str='') -> str
@@ -3438,7 +3438,7 @@ core ← _clip_prose(points[0], 52).rstrip('.')
 
 #### build_assignment_content_summary
 
-`study_note_record_organization/scripts/build_output.py:1145`
+`study_note_record_organization/scripts/build_output.py:1154`
 
 ```
 def build_assignment_content_summary(item: CatalogItem, all_text: str) -> list[str]
@@ -3498,7 +3498,7 @@ openers ← ['앞부분에서는', '중간에서는', '마무리에서는']
 
 #### is_prose_line
 
-`study_note_record_organization/scripts/build_output.py:1223`
+`study_note_record_organization/scripts/build_output.py:1232`
 
 ```
 def is_prose_line(line: str) -> bool
@@ -3530,7 +3530,7 @@ ascii_ratio ← sum((1 for c in s if ord(c) < 128)) / len(s)
 
 #### extract_study_points
 
-`study_note_record_organization/scripts/build_output.py:1240`
+`study_note_record_organization/scripts/build_output.py:1249`
 
 ```
 def extract_study_points(text: str, max_items: int=8) -> list[str]
@@ -3564,7 +3564,7 @@ seen ← set()
 
 #### soften_sentence
 
-`study_note_record_organization/scripts/build_output.py:1259`
+`study_note_record_organization/scripts/build_output.py:1268`
 
 ```
 def soften_sentence(s: str) -> str
@@ -3588,7 +3588,7 @@ s ← re.sub('\\s*등의\\s*$', '', s)
 
 #### weave_narrative
 
-`study_note_record_organization/scripts/build_output.py:1268`
+`study_note_record_organization/scripts/build_output.py:1277`
 
 ```
 def weave_narrative(opener: str, points: list[str], fallback: str='') -> str
@@ -3618,7 +3618,7 @@ rest ← ' '.join(cleaned[3:6])
 
 #### _phase_unit_narratives
 
-`study_note_record_organization/scripts/build_output.py:1288`
+`study_note_record_organization/scripts/build_output.py:1297`
 
 ```
 def _phase_unit_narratives(item: CatalogItem) -> list[tuple[str, str]]
@@ -3661,7 +3661,7 @@ blocks ← []
 
 #### build_study_narrative
 
-`study_note_record_organization/scripts/build_output.py:1434`
+`study_note_record_organization/scripts/build_output.py:1446`
 
 ```
 def build_study_narrative(item: CatalogItem) -> dict[str, Any]
@@ -3694,7 +3694,7 @@ reflection ← f'돌이켜 보면 {item.title}에서 {item.summary}와 관련된
 
 #### summarize_bullets
 
-`study_note_record_organization/scripts/build_output.py:1474`
+`study_note_record_organization/scripts/build_output.py:1486`
 
 ```
 def summarize_bullets(text: str, max_items: int=10) -> list[str]
@@ -3736,7 +3736,7 @@ out ← []
 
 #### make_overview
 
-`study_note_record_organization/scripts/build_output.py:1499`
+`study_note_record_organization/scripts/build_output.py:1511`
 
 ```
 def make_overview(item: CatalogItem, bullets: list[str]) -> str
@@ -3761,7 +3761,7 @@ def make_overview(item: CatalogItem, bullets: list[str]) -> str
 
 #### render_windows_programming1_markdown
 
-`study_note_record_organization/scripts/build_output.py:1519`
+`study_note_record_organization/scripts/build_output.py:1531`
 
 ```
 def render_windows_programming1_markdown(item: CatalogItem) -> str
@@ -3782,7 +3782,7 @@ lines ← ['---', f'id: {item.id}', f'type: {item.type}', f'category: {item.cate
 
 #### render_markdown
 
-`study_note_record_organization/scripts/build_output.py:1574`
+`study_note_record_organization/scripts/build_output.py:1586`
 
 ```
 def render_markdown(item: CatalogItem) -> str
@@ -3842,7 +3842,7 @@ lines.append(overview + '\n')
 
 #### main
 
-`study_note_record_organization/scripts/build_output.py:1658`
+`study_note_record_organization/scripts/build_output.py:1670`
 
 ```
 def main() -> None
@@ -4892,7 +4892,7 @@ print('[4/4] 빌드 완료! 성공적으로 포트폴리오 북이 생성되었�
 
 - study_note_record_organization/dashboard/js/data.js — 카드 목록, 요약 HTML, 원본 파일 지도를 window.SITE_DATA로 넣는다.
 - study_note_record_organization/dashboard/js/hero-images.js — data/image 경로를 window.HERO_IMAGES 배열로 넣는다.
-- study_note_record_organization/dashboard/js/sources/*.json — 원본 텍스트 170개. 키와 본문만 담는다.
+- study_note_record_organization/dashboard/js/sources/*.json — 원본 텍스트 171개. 키와 본문만 담는다.
 
 
 ## 학습 원본 파일 목록
@@ -5938,6 +5938,7 @@ data 폴더의 노트, 과제 문서, 이미지다. 함수가 없어 파일마�
 - data/data_study_note_record_organization/2026-10-18_add_data/페스트캠퍼스 디자인툴 초격차/포토샵 강의자료 필기/메모장 필기 페스트캠퍼스/포토샵 파트3 필기 chapter1.txt — 학습 기록 원본
 - data/data_study_note_record_organization/2026-10-18_add_data/페스트캠퍼스 디자인툴 초격차/포토샵 강의자료 필기/메모장 필기 페스트캠퍼스/포토샵 합성 chapter2 요약 정리하기.txt — 학습 기록 원본
 - data/data_study_note_record_organization/2026-10-18_add_data/페스트캠퍼스 디자인툴 초격차/포토샵 강의자료 필기/메모장 필기 페스트캠퍼스/포토샵 합성 chapter2 요약.txt — 학습 기록 원본
+- data/data_study_note_record_organization/2026-11-21_add_data/트렌드 코리아 2027 감상노트- 김난도 저.txt — 학습 기록 원본
 - data/data_study_note_record_organization/changenote/노트수정하기.txt — 학습 기록 원본
 - data/data_study_note_record_organization/Do it 5일만에 끝내는 깃&깃허브 입문 1장 독서노트.txt — 독서 노트
 - data/data_study_note_record_organization/Do it 5일만에 끝내는 깃&깃허브 입문 2장 독서노트.txt — 독서 노트
@@ -6073,6 +6074,7 @@ data 폴더의 노트, 과제 문서, 이미지다. 함수가 없어 파일마�
 - data/data_study_note_record_organization/콜로소 바이브 코딩 7강 수강노트.txt — 수강 노트
 - data/data_study_note_record_organization/콜로소 바이브 코딩 9강 수강노트.txt — 수강 노트
 - data/data_study_note_record_organization/트렌드 코리아 2026 독서노트.txt — 독서 노트
+- data/data_study_note_record_organization/트렌드 코리아 2027 감상노트.txt — 학습 기록 원본
 - data/data_study_note_record_organization/페스트캠퍼스 일스트레이터 입문 수강노트.txt — 수강 노트
 - data/data_study_note_record_organization/페스트캠퍼스 일스트레이터 입문 팁 수강노트.txt — 수강 노트
 - data/data_study_note_record_organization/페스트캠퍼스 포토샵 1장 수강노트.txt — 수강 노트

@@ -342,6 +342,7 @@ STUDY_META: dict[str, tuple[str, str, list[str], str]] = {
     "요즘 바이브 코딩 커서 AI 30가지 프로그램만들기": ("vibe-coding-30-apps", "바이브 코딩 30 프로젝트", ["cursor", "ai"], "book"),
     "정치가 왜이래": ("politics-why", "정치·시사", ["politics"], "book"),
     "트렌드 코리아 2026": ("trend-korea-2026", "2026 트렌드", ["trend", "business"], "book"),
+    "트렌드 코리아 2027": ("trend-korea-2027", "2027 소비·생활 트렌드", ["trend", "business"], "book"),
     "한국 2027 트렌드 : 초개인화 시대의 서막": (
         "korea-2027-hyper-personalization",
         "2027 초개인화 시대",
@@ -554,6 +555,14 @@ STUDY_NARRATIVES: dict[str, str] = {
         "앞으로 어떤 키워드가 뜰지 "
         "미리 훑어 보며 시야를 넓힌 독서였어요."
     ),
+    "trend-korea-2027": (
+        "2027년 소비·일과 생활이 AI와 어떻게 맞물리는지 한권으로 읽어 본 책이에요. "
+        "개인에게 맞춘 서비스와 더 잘게 나뉜 장바구니, 빠르게 바뀌는 시대에 전통·복고를 찾는 흐름을 정리했어요. "
+        "권태가 올 때는 문화 생활이나 해커톤처럼 잠깐 몰입하는 쪽이 도움이 되겠다고 적었고, "
+        "기록과 자동 저장이 일상이 되면서 아카이브 서비스가 중요해진다는 점도 남겨 두었어요. "
+        "회사에서는 개인 에이전트와 바이브 코딩을 어떻게 설계해 쓸지, "
+        "장기고객에게는 인간다운 상호작용과 감성이 왜 남는지까지 일과 삶 쪽으로 돌아본 독서였어요."
+    ),
     "korea-2027-hyper-personalization": (
         "맞춤 추천을 넘어 선택·판단·감성까지 세분화하는 초개인화와, "
         "일상 속 AI 비서·개인정보 투명성·인간 중심을 어떻게 볼지 정리했어요. "
@@ -678,7 +687,7 @@ def collect_study_groups() -> dict[str, list[str]]:
     return merged, skipped_hwpx
 
 
-EXPECTED_STUDY_GROUPS = 43
+EXPECTED_STUDY_GROUPS = 44
 
 
 def build_study_catalog() -> list[CatalogItem]:
@@ -1412,6 +1421,9 @@ STUDY_CREDITS: dict[str, str] = {
     ),
     "politics-why": (
         "홍준표 저자의 『정치가 왜이래』 - 실크로드를 읽고 남긴 독서예요."
+    ),
+    "trend-korea-2027": (
+        "김난도 저자의 『트렌드 코리아 2027』 - 미래의창을 읽고 남긴 독서예요."
     ),
     "cursor-ai-encyclopedia": (
         "서승완 저자의 『커서AI 트렌드&활용백과』 - 스마트북스를 읽고 남긴 독서예요."
