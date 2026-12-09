@@ -2,7 +2,7 @@
 
 **IT 기술 전반 분야** (웹, 모바일, AI, 데이터, 콘텐츠 제작 등) 취업 준비를 위해 제작한 정적 포트폴리오 사이트입니다. 자기소개서, 프로필, 온라인 명함, 이력서, 학습·과제 기록 아카이브를 각각 분리해 관리하며, GitHub Pages 같은 정적 호스팅 환경에 배포할 수 있도록 구성했습니다.
 
-Cursor AI의 바이브 코딩(Ask/Plan/Agent) 방법론으로 제작되었으며, 엔지니어링 문서화(기술명세, 코드북, 소스 번들)를 완비한 **포트폴리오 북 생태계**를 갖추고 있습니다.
+Claude Code(Cursor AI)의 바이브 코딩(Ask/Plan/Agent) 방법론으로 제작되었으며, 엔지니어링 문서화(기술명세, 코드북, 소스 번들)를 완비한 **포트폴리오 북 생태계**를 갖추고 있습니다.
 
 ## 프로젝트 소개
 
@@ -17,7 +17,7 @@ Cursor AI의 바이브 코딩(Ask/Plan/Agent) 방법론으로 제작되었으며
 - 카드로 보는 프로젝트 아카이브(PROJ_01~PROJ_21)
 
 ### 📚 엔지니어링 문서 생태계 (docs/ 폴더)
-- **포트폴리오 북** (`portfolio-book.pdf`) — Cursor AI 바이브 코딩 방법론 및 프로젝트 전체 아카이브
+- **포트폴리오 북** (`portfolio-book.pdf`) — Claude Code(Cursor AI) 바이브 코딩 방법론 및 프로젝트 전체 아카이브
 - **기술명세서** (`technical-specs.pdf`) — 요구사항, DFD, 화면 흐름, 프로세스 명세
 - **코드북** (`codebook.pdf`) — 화면 및 빌드 스크립트의 파일별 코드 해설
 - **코드 레퍼런스** (`code-reference.pdf`) — 함수/클래스 명세 및 유사코드
@@ -64,7 +64,7 @@ Cursor AI의 바이브 코딩(Ask/Plan/Agent) 방법론으로 제작되었으며
 - **검색 엔진 최적화 & AI 봇 차단**: 메인 자기소개서는 검색에 남기고, 자료 페이지는 `robots.txt`와 `tdmrep.json`으로 범위를 조절합니다.
 
 ### 📚 엔지니어링 문서 체계
-- **포트폴리오 북** (`portfolio-book.pdf`): Claude Code Cursor AI 바이브 코딩(Ask/Plan/Agent 모드) 방법론, 웹 아키텍처, 보안·SEO 거버넌스를 집약한 단행본
+- **포트폴리오 북** (`portfolio-book.pdf`): Claude Code(Cursor AI) 바이브 코딩(Ask/Plan/Agent 모드) 방법론, 웹 아키텍처, 보안·SEO 거버넌스를 집약한 단행본
 - **기술명세서** (`technical-specs.pdf`): 요구사항, 유스케이스, 자료흐름도, 화면 흐름, 프로세스 명세, 상태 전이 다이어그램
 - **코드북** (`codebook.pdf`): 화면 및 빌드 스크립트의 파일별 코드 해설
 - **코드 레퍼런스** (`code-reference.pdf`): 함수/클래스 명세 및 유사코드
@@ -89,7 +89,7 @@ Cursor AI의 바이브 코딩(Ask/Plan/Agent) 방법론으로 제작되었으며
 - **마크다운 처리**: Markdown-it, Pandoc 기반
 
 ### 개발 도구
-- **IDE**: Cursor AI (바이브 코딩 에코시스템)
+- **플랫폼**: Claude Code(Cursor AI) (바이브 코딩 에코시스템)
   - Ask 모드: 사전 검토 및 의사결정
   - Plan 모드: 실행 청사진 수립
   - Agent 모드: 멀티파일 편집 및 검증
@@ -100,10 +100,10 @@ Cursor AI의 바이브 코딩(Ask/Plan/Agent) 방법론으로 제작되었으며
 
 이 프로젝트는 아래 자료를 수강하거나 참고하며 제작했습니다.
 
-### Cursor AI & 바이브 코딩
+### Claude Code(Cursor AI) & 바이브 코딩
 - 박현규 『바로 배워 바로 쓰는 바로바로 바이브 코딩 with 커서 AI』 (골든래빗)
 - 박현규 『요즘 바이브 코딩 커서 AI 30가지 프로그램만들기』 (골든래빗)
-- Cursor AI 공식 문서 및 바이브 코딩 방법론
+- Claude Code(Cursor AI) 플랫폼 및 바이브 코딩 방법론
 
 ### 웹 기술
 - 유데미 「취준생을 위한 이력서 만들기 HTML + CSS + JavaScript」 강의
@@ -111,7 +111,7 @@ Cursor AI의 바이브 코딩(Ask/Plan/Agent) 방법론으로 제작되었으며
 
 ### 개발 & 협업
 - Do it 5일만에 끝내는 깃&깃허브 입문
-- 콜로소 바이브 코딩 (Cursor AI·웹 배포)
+- 콜로소 바이브 코딩 (Claude Code·Cursor AI·웹 배포)
 
 ### IT 기술 전반
 - Do it! Node.js 프로그래밍 입문
@@ -193,7 +193,7 @@ Cursor AI의 바이브 코딩(Ask/Plan/Agent) 방법론으로 제작되었으며
 
 | 문서 | 경로 | 내용 |
 | --- | --- | --- |
-| 포트폴리오 북 | `docs/portfolio-book.pdf` | Cursor AI 바이브 코딩(Ask/Plan/Agent), 기본 기술문서 체계, 웹 아키텍처, 보안·SEO 거버넌스, 59개 학습 아카이브를 집약한 포트폴리오 단행본 |
+| 포트폴리오 북 | `docs/portfolio-book.pdf` | Claude Code(Cursor AI) 바이브 코딩(Ask/Plan/Agent), 기본 기술문서 체계, 웹 아키텍처, 보안·SEO 거버넌스, 59개 학습 아카이브를 집약한 포트폴리오 단행본 |
 | 코드 설명 | `docs/code-reference.pdf` | 함수·클래스 설명, 인자, 반환, 유사코드 |
 | 코드북 | `docs/codebook.pdf` | 화면과 빌드 소스를 파일 순서대로 읽은 설명 |
 | 소스 모음 | `docs/source-bundle.pdf` | 주석이 붙은 소스를 파일 순서대로 이어 둔 본문 |
