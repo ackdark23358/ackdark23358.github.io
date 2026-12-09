@@ -64,7 +64,7 @@ Cursor AI의 바이브 코딩(Ask/Plan/Agent) 방법론으로 제작되었으며
 - **검색 엔진 최적화 & AI 봇 차단**: 메인 자기소개서는 검색에 남기고, 자료 페이지는 `robots.txt`와 `tdmrep.json`으로 범위를 조절합니다.
 
 ### 📚 엔지니어링 문서 체계
-- **포트폴리오 북** (`portfolio-book.pdf`): Cursor AI 바이브 코딩(Ask/Plan/Agent 모드) 방법론, 웹 아키텍처, 보안·SEO 거버넌스를 집약한 단행본
+- **포트폴리오 북** (`portfolio-book.pdf`): Claude Code Cursor AI 바이브 코딩(Ask/Plan/Agent 모드) 방법론, 웹 아키텍처, 보안·SEO 거버넌스를 집약한 단행본
 - **기술명세서** (`technical-specs.pdf`): 요구사항, 유스케이스, 자료흐름도, 화면 흐름, 프로세스 명세, 상태 전이 다이어그램
 - **코드북** (`codebook.pdf`): 화면 및 빌드 스크립트의 파일별 코드 해설
 - **코드 레퍼런스** (`code-reference.pdf`): 함수/클래스 명세 및 유사코드
@@ -279,10 +279,10 @@ GitHub Pages는 공개 웹사이트로 배포될 수 있으므로, 업로드 전
 
 - **발행일**: 2026년 5월 25일
 - **최종 개정일**: 2026년 12월 10일 (IT 기술 전반 분야 포지셔닝 업데이트)
-- **개발 도구**: Cursor AI (바이브 코딩 Ask/Plan/Agent 모드)
+- **개발 도구**: Claude Code (Cursor AI 바이브 코딩 Ask/Plan/Agent 모드)
 - **구성**: HTML5, CSS3, JavaScript 기반 정적 페이지
 
-Cursor AI의 바이브 코딩 방법론(Ask/Plan/Agent 모드)을 활용해 개발했습니다.
+Claude Code 플랫폼의 Cursor AI 바이브 코딩 방법론(Ask/Plan/Agent 모드)을 활용해 개발했습니다.
 
 자료를 제외한 문장이나 문구는 나의 생각을 프롬프트에 요청하여 생성한 문장이나 문구입니다. 학습록의 독서·강의·과제 원문과 요약은 자료로 두고, 이 문장의 대상에서 빼 둡니다. 같은 문장을 공개 페이지 하단의 제작 문구 다음에 둡니다.
 
