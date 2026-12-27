@@ -185,7 +185,7 @@
    */
   function maskAssignmentPrivacy(text) {
     return text
-      .replace(/(지도교수\s*[:：]\s*)\S+(?:\s*교수님)?/g, "$1OOO 교수님")
+      .replace(/((?:지도|담당)\s*교수\s*[:：]\s*)\S+(?:\s*교수님)?/g, "$1OOO 교수님")
       .replace(/((?:학\s*번|수\s*강\s*번\s*호)\s*[:：]\s*)\d+/g, "$1OOOOOOOO")
       .replace(/\(\d{7,8}\s+/g, "(OOOOOOOO ")
       .replace(/\(\d{7,8}\)/g, "(OOOOOOOO)")
@@ -391,7 +391,7 @@
       e.preventDefault();
       e.stopPropagation();
       var key = a.getAttribute("data-source");
-      if (key) openSourceViewer(key, a.textContent.trim());
+      if (key) openSourceViewer(key, a.title || a.textContent.trim());
     });
   }
 

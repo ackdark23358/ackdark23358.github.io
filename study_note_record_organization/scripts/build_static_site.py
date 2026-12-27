@@ -76,12 +76,12 @@ def mask_assignment_privacy(text: str) -> str:
     if not text:
         return text
     text = re.sub(
-        r"(지도교수\s*[:：]\s*)\S+(?:\s*교수님)?",
+        r"((?:지도|담당)\s*교수(?:\s|&nbsp;)*[:：](?:\s|&nbsp;)*)[^\s<&]+(?:\s*교수님)?",
         rf"\1{PROFESSOR_MASK}",
         text,
     )
     text = re.sub(
-        r"((?:학\s*번|수\s*강\s*번\s*호)\s*[:：]\s*)\d+",
+        r"((?:학(?:\s|&nbsp;)*번|수\s*강\s*번\s*호)(?:\s|&nbsp;)*[:：](?:\s|&nbsp;)*)\d+",
         rf"\1{STUDENT_ID_MASK}",
         text,
     )
@@ -296,11 +296,11 @@ def source_build_id(source_map: dict[str, str]) -> str:
 def stamp_index_scripts(build_id: str) -> None:
     """대시보드 index.html의 data.js, app.js, styles.css 주소에 빌드 아이디 쿼리를 붙인다.
 
-    원본 지도가 그대로여도 화면 스크립트와 스타일이 바뀌면 브라우저 캐시를 갱신한다.
+    원본 지도가 그대로여도 요약 데이터, 화면 스크립트, 스타일이 바뀌면 브라우저 캐시를 갱신한다.
     """
     index_path = SITE / "index.html"
     ui_parts = [build_id]
-    for rel in ("js/app.js", "css/styles.css"):
+    for rel in ("js/data.js", "js/app.js", "css/styles.css"):
         path = SITE / rel
         if path.is_file():
             ui_parts.append(hashlib.sha256(path.read_bytes()).hexdigest()[:8])

@@ -630,7 +630,7 @@ body:has(.site-header) .page {
 
 .modal {
   width: 100%;
-  max-width: 40rem;
+  max-width: 48rem;
   max-height: 90vh;
   background: var(--bg);
   border: 1px solid var(--border);
@@ -640,7 +640,7 @@ body:has(.site-header) .page {
 }
 
 .modal--wide {
-  max-width: 44rem;
+  max-width: 50rem;
 }
 
 #source-overlay {
@@ -761,6 +761,66 @@ body:has(.site-header) .page {
 .md-content a,
 .md-content a.source-link {
   color: var(--study);
+}
+
+/* 모달 제목과 같은 글자가 본문 맨 위에 한 번 더 나오지 않게 한다. */
+.modal__body .md-content > h1:first-child {
+  display: none;
+}
+
+.modal__body .md-content > h1:first-child + h2 {
+  margin-top: 0;
+}
+
+.modal__body .md-content > ul {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+.modal__body .md-content > ul > li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+  line-height: 1.65;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.modal__body .md-content > ul > li:last-child {
+  border-bottom: 0;
+}
+
+.modal__body .md-content strong {
+  color: var(--navy);
+}
+
+.md-content table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.93rem;
+  line-height: 1.6;
+}
+
+.md-content th,
+.md-content td {
+  padding: 0.55rem 0.7rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.md-content th {
+  background: var(--bg-subtle);
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.md-content th:first-child,
+.md-content td:first-child {
+  width: 6rem;
+  white-space: nowrap;
 }
 
 .source-plain {
